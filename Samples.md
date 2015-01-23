@@ -2,7 +2,7 @@
 Beta globine ([PDB-ID 1HHO](http://www.rcsb.org/pdb/explore/explore.do?structureId=1hho)) is an alpha helical protein which carries oxygen in your blood.
 You can load a structure of beta globin using rsync and the [DSSP server](http://swift.cmbi.ru.nl/gv/dssp/):
 ```bash
-$ rsync -avz rsync://rsync.cmbi.ru.nl/dssp/1hho.dssp ~/1hho.dssp
+$ rsync rsync://rsync.cmbi.ru.nl/dssp/1hho.dssp ~/1hho.dssp
 ```
 Next, clone the CPFP reposity in your java project and import the following packages:
 ```Java
