@@ -27,6 +27,6 @@ double firstPsi = betaGlobine.chains()[0].aminoAcids()[0].psi();
 System.out.println("first psi: " + firstPsi);
 
 // get the Phi of Gly-15 in the first Chain (1HHO:1)
-double phiOfS3ChainA = betaGlobine.chains()[0].aminoAcids()[14].phi();
-System.out.println("15th phi: " + phiOfS3ChainA);
+double phi = betaGlobine.chains()[0].aminoAcids()[14].phi();
+System.out.println("15th phi: " + phi);
 ```
